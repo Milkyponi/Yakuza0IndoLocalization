@@ -1,0 +1,67 @@
+================================================================================
+  YAKUZA 0 — LOKALISASI BAHASA INDONESIA v1.0.0 (Zero-DLL Auto-Patcher)
+  Oleh: Milky Poni / Milky Brain
+  GitHub: https://github.com/Milkyponi/Yakuza0IndoLocalization
+  Dukung proyek: https://trakteer.id/milkyponi
+================================================================================
+
+1. TENTANG MOD INI
+------------------
+Mod ini menerjemahkan 100% naskah cerita, cutscene, dialog in-game, substory,
+bisnis (Real Estate Royale & Cabaret Club Czar), Heat Actions, voice/battle
+subtitles, profil karakter, deskripsi item/skill/tutorial, ringkasan cerita,
+hingga minigame Yakuza 0 (PC Steam) ke Bahasa Indonesia alami latar 1988.
+
+- Total teks terpasang : 56.474 string berubah lintas 147 arsip/file game
+- Kebijakan Bahasa     : English UI / Indonesian Dialogue
+  * Menu, HUD, tombol, nama item/senjata/skill/toko/faksi/lokasi, dan honorifik
+    Jepang (-san, -chan, Aniki, Oyabun, Kyodai) tetap original agar familiar.
+  * Istilah kunci Yakuza 0 diterjemahkan konsisten (Tanah Kosong, Penguasa
+    Malam, Naga Dojima, Anjing Gila Shimano, Lima Miliarder, Lima Bintang).
+- Arsitektur Zero-DLL  : Tidak memerlukan YakuzaParless, dinput8.dll, atau
+  mod loader pihak ketiga — aman di Windows maupun Linux/Steam Deck (Proton)!
+
+2. PRASYARAT
+------------
+- Yakuza 0 versi PC Steam (original / vanilla).
+- Python 3 (tanpa perlu install library/pip apa pun — 100% stdlib).
+  * Linux / Steam Deck: Python 3 biasanya sudah terpasang bawaan.
+  * Windows: Jika belum ada, unduh gratis di https://www.python.org/downloads/
+    dan centang "Add Python to PATH" saat instalasi.
+- Ruang disk bebas ~2 GB untuk menyimpan backup otomatis (.orig.bak).
+
+3. CARA PEMASANGAN (1-KLIK)
+---------------------------
+PENTING: Pastikan game Yakuza 0 sedang TIDAK berjalan!
+
+[WINDOWS]
+1. Ekstrak seluruh isi file ZIP ini ke folder mana saja (misal di Desktop).
+2. Klik ganda (double-click) file `INSTALL.bat`.
+3. Skrip akan mendeteksi folder Yakuza 0 secara otomatis (atau meminta Anda
+   menempelkan path folder "Yakuza 0" jika disimpan di drive custom).
+4. Tunggu ~1-2 menit hingga muncul pesan "INSTALASI BERHASIL!".
+5. Jalankan Yakuza 0 seperti biasa dari Steam.
+
+[LINUX / STEAM DECK]
+1. Ekstrak seluruh isi file ZIP ini ke folder mana saja.
+2. Buka terminal di folder hasil ekstrak, lalu jalankan:
+     chmod +x INSTALL.sh UNINSTALL.sh
+     ./INSTALL.sh
+   (Atau langsung sertakan path game: `./INSTALL.sh "/path/ke/Yakuza 0"`)
+3. Tunggu ~1-2 menit hingga selesai, lalu jalankan Yakuza 0 lewat Steam/Proton.
+
+4. CARA UNINSTALL (KEMBALI KE BAHASA INGGRIS VANILLA)
+-----------------------------------------------------
+- Windows          : Klik ganda `UNINSTALL.bat`
+- Linux/Steam Deck : Jalankan `./UNINSTALL.sh`
+- Alternatif Steam : Klik kanan Yakuza 0 -> Properties -> Installed Files ->
+                     Verify integrity of game files.
+
+Seluruh file asli Anda otomatis dicadangkan dengan ekstensi `.orig.bak`
+sebelum pemasangan, sehingga rollback 100% aman bit-for-bit.
+
+5. DUKUNGAN & LAPORAN BUG
+-------------------------
+Menemukan typo, baris terpotong, atau kalimat janggal?
+Silakan buka Issue di: https://github.com/Milkyponi/Yakuza0IndoLocalization/issues
+Dukung pengembangan mod lokalisasi gratis lainnya: https://trakteer.id/milkyponi

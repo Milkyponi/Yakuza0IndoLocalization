@@ -1,0 +1,6 @@
+*.zip
+*.par
+*.bak
+*.json.gz
+__pycache__/
+.DS_Store
